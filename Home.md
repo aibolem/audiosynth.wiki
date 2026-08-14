@@ -17,4 +17,9 @@ https://web.archive.org/web/20160329043004/http://www.acoustics.salford.ac.uk/ac
 
 https://aibolem.github.io/audiosynth/
 
+[<img width="497" height="418" alt="image" src="https://github.com/user-attachments/assets/49b7ff68-8ed5-4a93-bcf8-9734eaecf375" />
+](https://aibolem.github.io/audiosynth/audiosynth.pdf)
+
+
+to wiev all page open [.pdf](https://aibolem.github.io/audiosynth/audiosynth.pdf) or click on image
 
