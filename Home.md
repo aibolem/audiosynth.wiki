@@ -7,6 +7,9 @@ https://aibolem.github.io/audiosynth/
 <img width="947" height="415" alt="image" src="https://github.com/user-attachments/assets/9ba77c52-edf9-4bed-822c-b6042a4f3ed7" />
 
 
+<img width="591" height="540" alt="image" src="https://github.com/user-attachments/assets/60f8fb6b-be15-44bc-b221-0a6a33e64af5" />
+
+
 
 https://web.archive.org/web/20160329043004/http://www.acoustics.salford.ac.uk/acoustics_info/sound_synthesis/
 
